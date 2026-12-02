@@ -1,0 +1,15 @@
+{
+  "name": "token-reporter",
+  "owner": { "name": "The Token Reporter", "url": "https://tokenreporter.ai" },
+  "metadata": { "description": "The Token Reporter: what to do in AI this week, for you." },
+  "plugins": [
+    {
+      "name": "token-reporter",
+      "source": "./",
+      "description": "Daily AI news, open-source projects, models and events turned into up to five actions that fit who you are and the AI tools you use; plus search over the last 30 days.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "homepage": "https://tokenreporter.ai/for-you"
+    }
+  ]
+}

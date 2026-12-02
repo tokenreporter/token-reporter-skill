@@ -1,0 +1,23 @@
+{
+  "name": "token-reporter",
+  "version": "1.0.0",
+  "description": "What to do in AI this week, for you: The Token Reporter's daily AI news, open-source projects, models and events, matched to who you are and the AI tools you use. Includes a search connector for the last 30 days.",
+  "author": {
+    "name": "The Token Reporter",
+    "url": "https://tokenreporter.ai"
+  },
+  "homepage": "https://tokenreporter.ai/for-you",
+  "repository": "https://github.com/tokenreporter/token-reporter-skill",
+  "license": "MIT",
+  "keywords": [
+    "ai news",
+    "news",
+    "open source",
+    "mcp",
+    "personal briefing",
+    "developer tools",
+    "ai tools"
+  ],
+  "privacyPolicyUrl": "https://tokenreporter.ai/privacy",
+  "icon": ".claude-plugin/icon.png"
+}

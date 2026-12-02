@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "token-reporter": {
+      "type": "http",
+      "url": "https://tokenreporter.ai/mcp"
+    }
+  }
+}

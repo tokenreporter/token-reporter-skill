@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "ai.tokenreporter/news",
+  "title": "The Token Reporter",
+  "description": "AI news, open-source projects, models and events from the last 30 days, searchable by meaning, with actions for 21 kinds of readers.",
+  "version": "1.0.0",
+  "websiteUrl": "https://tokenreporter.ai",
+  "repository": { "url": "https://github.com/tokenreporter/token-reporter-skill", "source": "github" },
+  "remotes": [
+    { "type": "streamable-http", "url": "https://tokenreporter.ai/mcp" }
+  ]
+}
