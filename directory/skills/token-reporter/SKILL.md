@@ -44,8 +44,8 @@ Look at these, where they exist:
 
 - The machine: operating system and chip, memory, and the GPU and its memory (on Apple silicon, the unified memory).
 - AI command-line tools and their versions: `claude --version`, `codex --version`, `gemini --version`, `cursor --version`, `ollama --version`.
-- Claude Code: the configured model in `~/.claude/settings.json`, skill folder names in `~/.claude/skills`, MCP server names in `~/.claude.json`.
-- Codex (`~/.codex/config.toml`), Gemini CLI (`~/.gemini/settings.json`) and Cursor (`~/.cursor/mcp.json`): the configured model and MCP server names only.
+- Claude Code: the configured model in `~/.claude/settings.json`, skill folder names in `~/.claude/skills`, and MCP server names from `claude mcp list`.
+- Codex (`~/.codex/config.toml`) and Gemini CLI (`~/.gemini/settings.json`): the configured model only. For Cursor and any other MCP servers they use, ask them.
 - AI apps installed (ChatGPT, Claude, Cursor, Windsurf, LM Studio, Ollama and similar), and AI editor extensions (folder names in `~/.vscode/extensions`, `~/.cursor/extensions`, `~/.windsurf/extensions`).
 - Local models: `ollama list`, folder names in `~/.lmstudio/models`.
 - Which AI services they have paid plans or API access for: ask them; do not look at environment variables or key files.
