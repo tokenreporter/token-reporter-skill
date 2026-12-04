@@ -38,7 +38,7 @@ If you cannot write files (a chat app), keep the profile in this conversation an
 
 ## 2. Learn their current AI setup
 
-Only where you can read files and run commands on the user's computer (Claude Code, Codex, Cursor, Gemini CLI and similar). First say what you will look at and ask before running anything. Everything here is read-only: record names and versions only, never print or repeat a key, token, password or the contents of a `.env` file, and send nothing anywhere.
+Only where you can read files and run commands on the user's computer (Claude Code, Codex, Cursor, Gemini CLI and similar). First say what you will look at and ask before running anything. Everything here is read-only: record names and versions only, never open files that hold keys or passwords, and send nothing anywhere.
 
 Look at these, where they exist:
 
@@ -48,7 +48,7 @@ Look at these, where they exist:
 - Codex (`~/.codex/config.toml`), Gemini CLI (`~/.gemini/settings.json`) and Cursor (`~/.cursor/mcp.json`): the configured model and MCP server names only.
 - AI apps installed (ChatGPT, Claude, Cursor, Windsurf, LM Studio, Ollama and similar), and AI editor extensions (folder names in `~/.vscode/extensions`, `~/.cursor/extensions`, `~/.windsurf/extensions`).
 - Local models: `ollama list`, folder names in `~/.lmstudio/models`.
-- Which well-known API key names are set in the environment (such as `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GEMINI_API_KEY`), checking only whether each is set, never its value.
+- Which AI services they have paid plans or API access for: ask them; do not look at environment variables or key files.
 - The current project: its languages, and the AI libraries with the versions it pins (`package.json`, `requirements.txt`, `pyproject.toml`, `go.mod`, `Cargo.toml` and similar).
 
 From the scan, note for yourself: their tools (as ids like `claude-code`, `cursor`, `ollama`, `github-copilot`), languages, libraries with versions, platform (`mac`, `windows`, `linux`) and how much GPU memory they have (`gpu_memory_gb`; on Apple silicon it is the unified memory).
@@ -93,7 +93,7 @@ If `week.json` cannot be fetched, use `actions.json` instead and say the picks c
 
 Before choosing picks, go through `checks` and compare each one with the scan and the profile:
 
-- A model in their config (Claude Code, Codex, Gemini, Cursor settings, `.env` model names they mention) that a `retirement` names.
+- A model in their config (Claude Code, Codex, Gemini, Cursor settings, model names they mention) that a `retirement` names.
 - A library or tool in `affects` that they have, at a version inside `versions` (when given), for `security` and `breaking`.
 - A service or plan they named in the profile, for `price` and `policy`.
 
