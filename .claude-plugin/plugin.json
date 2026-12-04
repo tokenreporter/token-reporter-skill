@@ -1,5 +1,6 @@
 {
   "name": "token-reporter",
+  "displayName": "The Token Reporter",
   "version": "1.0.0",
   "description": "What to do in AI this week, for you: The Token Reporter's daily AI news, open-source projects, models and events, matched to who you are and the AI tools you use. Includes a search connector for the last 30 days.",
   "author": {
@@ -8,6 +9,8 @@
   },
   "homepage": "https://tokenreporter.ai/for-you",
   "repository": "https://github.com/tokenreporter/token-reporter-skill",
+  "documentationUrl": "https://github.com/tokenreporter/token-reporter-skill#readme",
+  "supportUrl": "https://github.com/tokenreporter/token-reporter-skill/issues",
   "license": "MIT",
   "keywords": [
     "ai news",
